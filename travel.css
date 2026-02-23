@@ -1,0 +1,30 @@
+*{
+margin:0;
+padding:0;
+}
+
+.c-item{
+height:800px;
+}
+
+.c-img{
+ height:100%;
+ object-fit:cover;
+}
+
+.carousel-caption {
+    background: rgba(220, 220, 220, 0.5);
+    padding: 12px 30px;
+    border-radius: 10px;
+    width: fit-content;      /* shrink to text */
+    max-width: 60%;          /* optional limit */
+    margin: 0 auto;   
+}
+
+.carousel-caption h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;}
